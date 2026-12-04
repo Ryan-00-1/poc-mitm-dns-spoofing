@@ -1,5 +1,3 @@
-# poc-mitm-dns-spoofing
-PoC de ataque Man-in-the-Middle (ARP + DNS Spoofing) y captura de credenciales HTTP en GNS3.
 # PoC: Ataque Man-in-the-Middle (ARP + DNS Spoofing) y Captura de Credenciales HTTP
 
 Prueba de concepto (PoC) desarrollada en un entorno virtualizado en **GNS3** para demostrar cómo un atacante situado en la misma red local puede interceptar tráfico legítimo, suplantar la resolución de un dominio interno (`intranet.lab`) y capturar credenciales transmitidas en texto plano mediante **HTTP**.

@@ -41,7 +41,7 @@ Este ataque combina tres fallos habituales en redes locales mal configuradas par
 
 ## 3. Vídeo de la Prueba de Concepto (PoC)
 
-> **[Ver vídeo de la PoC (máx. 10 min)](#)** *(Sustituir `#` por el enlace al vídeo)*
+> **[Ver vídeo de la PoC (máx. 10 min)](https://gvaedu-my.sharepoint.com/:f:/r/personal/bryguaram_alu_edu_gva_es/Documents/PoC%20Ataque%20MitM%20con%20ARP%20y%20DNS%20Spoofing?d=w6b5861e800914a01a43ce2c774e1efde&csf=1&web=1&e=tXhxel)** *(Sustituir `#` por el enlace al vídeo)*
 
 **Resumen de lo que se muestra en el vídeo:**
 1. Acceso normal desde Lubuntu a `http://intranet.lab` conectando con el servidor real de Alpine (`192.168.50.10`).

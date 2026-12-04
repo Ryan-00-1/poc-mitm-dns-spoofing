@@ -110,8 +110,11 @@ Este ataque combina tres fallos habituales en redes locales mal configuradas par
 ### 3. Redirección de la víctima al portal falso
 ![Web falsa en Lubuntu](capturas/04-web-falsa.png)
 
-### 4. Análisis de paquetes en Wireshark
-![Captura en Wireshark](capturas/05-wireshark.png)
+### 4. Captura de credenciales en Bettercap
+![Credenciales en Bettercap](capturas/05-bettercap-credenciales.png)
+
+### 5. Análisis de paquetes y credenciales en Wireshark
+![Captura en Wireshark](capturas/06-wireshark-credenciales.png)
 
 ---
 
